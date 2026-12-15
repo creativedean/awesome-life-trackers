@@ -1,0 +1,54 @@
+# Awesome Life Trackers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+A curated list of apps, websites, and tools for tracking anything in life — food, drink, sports, outdoors, events, habits and more.
+
+Discover services to track restaurants, beers, wines, runs, trails, ski days, stadiums visited, concerts, theater shows, and other real-life experiences.
+
+## Contents
+
+- [Food & Drink](#food--drink)
+- [Sports & Outdoors](#sports--outdoors)
+- [Stage & Live Events](#stage--live-events)
+- [Discontinued Services](#discontinued-services)
+
+## Legend
+
+- **Platforms:** Listed directly after the description (for example, Web, Android, iOS, Windows, macOS, Linux, Docker, or PWA).
+- **Self-hosted:** The software can be installed and operated on your own infrastructure.
+- **Free:** The service can be used without payment.
+- **Freemium:** A free tier is available, with optional paid features.
+- **Paid:** A subscription or payment is required.
+- **No Ads:** Advertising-free use is confirmed.
+- **Open Source:** The source repository and licence are linked.
+
+---
+
+## Food & Drink
+
+<!-- initial entries proposed, pending approval -->
+
+## Sports & Outdoors
+
+<!-- initial entries proposed, pending approval -->
+
+## Stage & Live Events
+
+<!-- initial entries proposed, pending approval -->
+
+## Discontinued Services
+
+---
+
+## Contributing
+
+Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a suggestion or pull request. You can also [suggest a tracker](https://github.com/creativedean/awesome-life-trackers/issues/new?template=suggest-tracker.yml).
+
+## Disclaimer
+
+This is an independent community-curated list. Inclusion does not imply endorsement or affiliation with any listed service.
+
+Information about pricing, platforms, advertising, and availability may change over time.
+
+## License
+
+The contents of this repository are dedicated to the public domain under [CC0 1.0](LICENSE).
