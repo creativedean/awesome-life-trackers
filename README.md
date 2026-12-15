@@ -32,7 +32,8 @@ Discover services to track restaurants, beers, wines, runs, trails, ski days, st
 
 ## Sports & Outdoors
 
-<!-- initial entries proposed, pending approval -->
+- [AllTrails](https://www.alltrails.com/) - A trail tracker for finding routes, recording hikes, and saving maps for offline use. Web, Android, iOS · Freemium.
+
 
 ## Stage & Live Events
 
