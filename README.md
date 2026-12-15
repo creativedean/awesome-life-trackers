@@ -35,6 +35,7 @@ Discover services to track restaurants, beers, wines, runs, trails, ski days, st
 - [AllTrails](https://www.alltrails.com/) - A trail tracker for finding routes, recording hikes, and saving maps for offline use. Web, Android, iOS · Freemium.
 - [Futbology](https://www.futbology.app/) - A groundhopping tracker for logging matches seen at stadiums, with personal stats and badges. Android, iOS · Freemium.
 - [Slopes](https://getslopes.com/) - A ski and snowboard tracker for recording days, resort maps, stats, and friend leaderboards. Android, iOS · Freemium · No **Ads**.
+- [Strava](https://www.strava.com/) - A sports tracker for recording runs, rides and other activities, with maps, segments, clubs and challenges. Web, Android, iOS · Freemium.
 
 
 ## Stage & Live Events
