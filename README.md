@@ -25,15 +25,22 @@ Discover services to track restaurants, beers, wines, runs, trails, ski days, st
 
 ## Food & Drink
 
-<!-- initial entries proposed, pending approval -->
+- [Beli](https://beliapp.com/) - A restaurant tracker for keeping ranked lists and maps of places tried and want to try, with friends' recommendations. Android, iOS · Free.
+- [Untappd](https://untappd.com/) - A drink journal for checking in beers, rating drinks, earning badges, and following bars and breweries. Web, Android, iOS · Freemium.
+- [Vivino](https://www.vivino.com/) - A wine tracker for scanning labels, rating bottles, managing a cellar, and buying from a marketplace. Web, Android, iOS · Freemium.
 
 ## Sports & Outdoors
 
-<!-- initial entries proposed, pending approval -->
+- [AllTrails](https://www.alltrails.com/) - A trail tracker for finding routes, recording hikes, and saving maps for offline use. Web, Android, iOS · Freemium.
+- [Futbology](https://www.futbology.app/) - A groundhopping tracker for logging matches seen at stadiums, with personal stats and badges. Android, iOS · Freemium.
+- [Slopes](https://getslopes.com/) - A ski and snowboard tracker for recording days, resort maps, stats, and friend leaderboards. Android, iOS · Freemium · No **Ads**.
+- [Strava](https://www.strava.com/) - A sports tracker for recording runs, rides and other activities, with maps, segments, clubs and challenges. Web, Android, iOS · Freemium.
+- [Wikiloc](https://www.wikiloc.com/) - A trail tracker for recording GPS routes with photos, and following millions of outdoor trails offline. Web, Android, iOS · Freemium.
 
 ## Stage & Live Events
 
-<!-- initial entries proposed, pending approval -->
+- [Mezzanine](https://www.theaterdiary.com/) - A theater diary for logging shows seen, with ratings, reviews, lists, stats, and program scans. iOS · Freemium.
+- [Momento](https://www.acmomento.com/) - A live-event tracker for logging concerts, games and shows attended, with stats and digital ticket stubs. Android, iOS · Free.
 
 ## Discontinued Services
 
