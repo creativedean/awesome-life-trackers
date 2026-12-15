@@ -26,6 +26,7 @@ Discover services to track restaurants, beers, wines, runs, trails, ski days, st
 ## Food & Drink
 
 - [Beli](https://beliapp.com/) - A restaurant tracker for keeping ranked lists and maps of places tried and want to try, with friends' recommendations. Android, iOS · Free.
+- [Untappd](https://untappd.com/) - A drink journal for checking in beers, rating drinks, earning badges, and following bars and breweries. Web, Android, iOS · Freemium.
 
 
 ## Sports & Outdoors
