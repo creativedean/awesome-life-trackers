@@ -4,6 +4,8 @@ A curated list of apps, websites, and tools for tracking anything in life — fo
 
 Discover services to track restaurants, beers, wines, runs, trails, ski days, stadiums visited, concerts, theater shows, and other real-life experiences.
 
+For books, movies, TV shows, anime, manga, music and video games, see also [awesome-trackers](https://github.com/creativedean/awesome-trackers).
+
 ## Contents
 
 - [Food & Drink](#food--drink)
