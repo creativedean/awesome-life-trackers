@@ -41,7 +41,8 @@ Discover services to track restaurants, beers, wines, runs, trails, ski days, st
 
 ## Stage & Live Events
 
-<!-- initial entries proposed, pending approval -->
+- [Mezzanine](https://www.theaterdiary.com/) - A theater diary for logging shows seen, with ratings, reviews, lists, stats, and program scans. iOS · Freemium.
+
 
 ## Discontinued Services
 
