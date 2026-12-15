@@ -25,7 +25,8 @@ Discover services to track restaurants, beers, wines, runs, trails, ski days, st
 
 ## Food & Drink
 
-<!-- initial entries proposed, pending approval -->
+- [Beli](https://beliapp.com/) - A restaurant tracker for keeping ranked lists and maps of places tried and want to try, with friends' recommendations. Android, iOS · Free.
+
 
 ## Sports & Outdoors
 
