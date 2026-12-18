@@ -11,6 +11,7 @@
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { createServer as createNetServer } from 'node:net';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -46,31 +47,52 @@ function findChrome() {
   return null;
 }
 
+function freePort() {
+  return new Promise((resolve, reject) => {
+    const probe = createNetServer();
+    probe.once('error', reject);
+    probe.listen(0, '127.0.0.1', () => {
+      const { port } = probe.address();
+      probe.close(() => resolve(port));
+    });
+  });
+}
+
 async function launchChrome() {
   const binary = findChrome();
   if (!binary) throw new Error('Chrome/Chromium not found. Install one or set CHROME_PATH.');
   const profile = mkdtempSync(join(tmpdir(), 'awesome-life-trackers-smoke-'));
+  const port = await freePort();
   const args = [
     '--headless=new', '--disable-gpu', '--disable-dev-shm-usage', '--hide-scrollbars', '--no-first-run',
     '--no-default-browser-check', '--disable-extensions', '--disable-background-networking',
-    '--remote-debugging-port=0', `--user-data-dir=${profile}`, 'about:blank',
+    '--disable-component-update', '--disable-default-apps', '--disable-sync', '--mute-audio',
+    '--password-store=basic', '--use-mock-keychain',
+    `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`, 'about:blank',
   ];
-  if (process.env.CHROME_NO_SANDBOX === '1') args.unshift('--no-sandbox');
-  const child = spawn(binary, args, { stdio: 'ignore' });
-  const portFile = join(profile, 'DevToolsActivePort');
-  const deadline = Date.now() + 15000;
-  let raw = '';
+  if (process.env.CHROME_NO_SANDBOX === '1') args.unshift('--no-sandbox', '--disable-setuid-sandbox');
+  const child = spawn(binary, args, { stdio: ['ignore', 'pipe', 'pipe'] });
+  let output = '';
+  const collect = (chunk) => { output = (output + chunk.toString()).slice(-4000); };
+  child.stdout.on('data', collect);
+  child.stderr.on('data', collect);
+  let exited = null;
+  child.once('exit', (code, signal) => { exited = { code, signal }; });
+  const deadline = Date.now() + 20000;
+  let ready = false;
   while (Date.now() < deadline) {
-    if (existsSync(portFile)) {
-      raw = readFileSync(portFile, 'utf8').trim();
-      if (raw) break;
-    }
-    await sleep(50);
+    if (exited) break;
+    try {
+      const res = await fetch(`http://127.0.0.1:${port}/json/version`);
+      if (res.ok) { ready = true; break; }
+    } catch (_) { /* Chrome is still starting */ }
+    await sleep(150);
   }
-  const port = Number(raw.split(/\r?\n/)[0]);
-  if (!port) {
+  if (!ready) {
     child.kill('SIGKILL');
-    throw new Error('Chrome did not expose a DevTools port within 15s.');
+    const exitInfo = exited ? `; exited code=${exited.code} signal=${exited.signal}` : '';
+    const log = output.trim() ? `\nChrome output:\n${output.trim()}` : '';
+    throw new Error(`Chrome did not expose DevTools on port ${port} (${binary})${exitInfo}${log}`);
   }
   return { child, profile, port };
 }
