@@ -11,6 +11,8 @@ For books, movies, TV shows, anime, manga, music and video games, see also [awes
 - [Food & Drink](#food--drink)
 - [Sports & Outdoors](#sports--outdoors)
 - [Stage & Live Events](#stage--live-events)
+- [Habits](#habits)
+- [Plants & Garden](#plants--garden)
 - [Discontinued Services](#discontinued-services)
 
 ## Legend
@@ -35,14 +37,25 @@ For books, movies, TV shows, anime, manga, music and video games, see also [awes
 
 - [AllTrails](https://www.alltrails.com/) - A trail tracker for finding routes, recording hikes, and saving maps for offline use. Web, Android, iOS · Freemium.
 - [Futbology](https://www.futbology.app/) - A groundhopping tracker for logging matches seen at stadiums, with personal stats and badges. Android, iOS · Freemium.
+- [Relive](https://www.relive.com/) - An outdoor activity tracker that turns runs, rides and hikes into shareable 3D flyover videos with your photos. Android, iOS · Freemium.
 - [Slopes](https://getslopes.com/) - A ski and snowboard tracker for recording days, resort maps, stats, and friend leaderboards. Android, iOS · Freemium · No **Ads**.
 - [Strava](https://www.strava.com/) - A sports tracker for recording runs, rides and other activities, with maps, segments, clubs and challenges. Web, Android, iOS · Freemium.
 - [Wikiloc](https://www.wikiloc.com/) - A trail tracker for recording GPS routes with photos, and following millions of outdoor trails offline. Web, Android, iOS · Freemium.
 
 ## Stage & Live Events
 
+- [Concert Archives](https://www.concertarchives.org/) - A concert diary for logging shows and festivals attended, with setlists, photos, stats and a community of concertgoers. Web, Android, iOS · Freemium.
 - [Mezzanine](https://www.theaterdiary.com/) - A theater diary for logging shows seen, with ratings, reviews, lists, stats, and program scans. iOS · Freemium.
 - [Momento](https://www.acmomento.com/) - A live-event tracker for logging concerts, games and shows attended, with stats and digital ticket stubs. Android, iOS · Free.
+
+## Habits
+
+- [Loop Habit Tracker](https://loophabits.org/) - An Android habit tracker with reminders, charts and statistics, storing data locally without an account. Android · Free · **Open Source** ([GPL-3.0](https://github.com/iSoron/uhabits)).
+- [OpenHabitTracker](https://openhabittracker.net/) - A habit tracker with notes and tasks that measures habits by overdue time, with optional self-hosted sync. Web, Windows, Linux, Android, iOS, macOS, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([GPL-3.0](https://github.com/Jinjinov/OpenHabitTracker)).
+
+## Plants & Garden
+
+- [Planti](https://planti.app/) - A plant care tracker with AI identification, watering reminders and shared household care. Android, iOS · Freemium.
 
 ## Discontinued Services
 
