@@ -50,6 +50,7 @@ For books, movies, TV shows, anime, manga, music and video games, see also [awes
 
 ## Habits
 
+- [Coffee-to-Matcha Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) - A 21-day caffeine step-down habit tracker and taper schedule generator with .ics calendar reminders, a printable tracker PDF, and a USDA/MEXT/MAFF caffeine reference CSV without an account. Web · Free · No **Ads** · **Open Source** ([CC BY 4.0](https://github.com/carrabre/coffee-to-matcha-21-day-taper)).
 - [Loop Habit Tracker](https://loophabits.org/) - An Android habit tracker with reminders, charts and statistics, storing data locally without an account. Android · Free · **Open Source** ([GPL-3.0](https://github.com/iSoron/uhabits)).
 - [OpenHabitTracker](https://openhabittracker.net/) - A habit tracker with notes and tasks that measures habits by overdue time, with optional self-hosted sync. Web, Windows, Linux, Android, iOS, macOS, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([GPL-3.0](https://github.com/Jinjinov/OpenHabitTracker)).
 
