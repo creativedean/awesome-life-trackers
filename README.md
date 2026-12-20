@@ -12,6 +12,7 @@ For books, movies, TV shows, anime, manga, music and video games, see also [awes
 - [Sports & Outdoors](#sports--outdoors)
 - [Stage & Live Events](#stage--live-events)
 - [Habits](#habits)
+- [Health & Symptoms](#health--symptoms)
 - [Plants & Garden](#plants--garden)
 - [Discontinued Services](#discontinued-services)
 
@@ -52,6 +53,16 @@ For books, movies, TV shows, anime, manga, music and video games, see also [awes
 
 - [Loop Habit Tracker](https://loophabits.org/) - An Android habit tracker with reminders, charts and statistics, storing data locally without an account. Android · Free · **Open Source** ([GPL-3.0](https://github.com/iSoron/uhabits)).
 - [OpenHabitTracker](https://openhabittracker.net/) - A habit tracker with notes and tasks that measures habits by overdue time, with optional self-hosted sync. Web, Windows, Linux, Android, iOS, macOS, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([GPL-3.0](https://github.com/Jinjinov/OpenHabitTracker)).
+
+## Health & Symptoms
+
+- [Bearable](https://bearable.app) - A symptom and mood tracker for chronic conditions, correlating symptoms with sleep, medication, and other factors. Android, iOS · Freemium.
+
+- [Daylio](https://daylio.net) - A micro-diary and mood tracker that logs mood and activities with two taps, no writing required. Android, iOS · Freemium.
+
+- [Guava](https://guavahealth.com) - A health tracker that combines symptom logging with imported medical records and lab results. Android, iOS · Freemium.
+
+- [TriLog](https://trilog.app) - A personal data logger for energy, mood, symptoms, and habits on one timeline with sleep and weather, stored on-device without an account. iOS · Paid · No **Ads**.
 
 ## Plants & Garden
 
