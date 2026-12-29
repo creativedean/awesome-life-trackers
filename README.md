@@ -50,6 +50,7 @@ For books, movies, TV shows, anime, manga, music and video games, see also [awes
 
 ## Habits
 
+- [Habit Tracker by Play3rs](https://play.google.com/store/apps/details?id=com.play3rs.habittracker) - An Android habit tracker with streaks, reminders and progress statistics. Android · Freemium.
 - [Loop Habit Tracker](https://loophabits.org/) - An Android habit tracker with reminders, charts and statistics, storing data locally without an account. Android · Free · **Open Source** ([GPL-3.0](https://github.com/iSoron/uhabits)).
 - [OpenHabitTracker](https://openhabittracker.net/) - A habit tracker with notes and tasks that measures habits by overdue time, with optional self-hosted sync. Web, Windows, Linux, Android, iOS, macOS, Docker · **Self-hosted** · Free · No **Ads** · **Open Source** ([GPL-3.0](https://github.com/Jinjinov/OpenHabitTracker)).
 
